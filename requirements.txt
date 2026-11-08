@@ -1,0 +1,21 @@
+# Base analítica
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+matplotlib>=3.8
+jupyter>=1.0
+nbformat>=5.10
+
+# Baseline neuronal (E0)
+tensorflow>=2.16
+
+# Transfer learning multilingüe (E1+)
+transformers>=4.45
+datasets>=3.0
+accelerate>=1.0
+sentencepiece>=0.2
+torch>=2.4
+
+# Utilidades
+joblib>=1.4
+tqdm>=4.66

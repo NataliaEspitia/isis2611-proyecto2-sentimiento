@@ -1,0 +1,35 @@
+# Competition data: download separately; do not publish by accident.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Trained models / checkpoints can be large. Use Drive, Kaggle output or Git LFS if needed.
+models/*
+!models/.gitkeep
+checkpoints/
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.safetensors
+
+# Kaggle submissions: keep local unless you intentionally want to version a specific one.
+submissions/*.csv
+!submissions/.gitkeep
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
