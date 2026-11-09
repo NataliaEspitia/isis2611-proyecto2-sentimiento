@@ -33,3 +33,6 @@ venv/
 Thumbs.db
 .vscode/
 .idea/
+
+# Predicciones sobre eval de cada experimento (equivalen a envíos): solo locales
+reports/experiments/*/eval_predictions.csv

@@ -1,0 +1,33 @@
+{
+  "experiment": "E0_bigru",
+  "run_id": "E0_bigru",
+  "kind": "rnn",
+  "config": {
+    "emb_dim": 200,
+    "hidden": 128,
+    "dropout": 0.3,
+    "lr": 0.002,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "epochs": 15,
+    "patience": 3,
+    "max_len": 200,
+    "min_freq": 2,
+    "seed": 42
+  },
+  "augment": [],
+  "aug_options": {},
+  "full": false,
+  "n_original": 16372,
+  "n_augmented": 0,
+  "info": {
+    "total_params": 2528547,
+    "trainable_params": 2528547,
+    "vocab_size": 11364,
+    "n_train": 16372,
+    "train_minutes": 1.9606487472852072
+  },
+  "best_epoch": 13,
+  "git_commit": "9501257",
+  "date": "2026-11-09T00:47:00"
+}
