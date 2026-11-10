@@ -1,2 +1,0 @@
-run_id,experiment,seed,full,date,git_commit,model,augment,n_train_total,best_epoch,train_minutes,max_memory_gb,val_accuracy,val_macro_f1,val_en,val_es,val_es-en,val_fr,val_mixto,val_pt,val_origen_nueva,val_origen_parte1
-E0_bigru,E0_bigru,42,False,2026-11-09T00:47:00,9501257,BiGRU,,16372,13,2.1,,0.8337,0.8461,0.7079,0.893,0.6693,0.7225,1.0,0.7681,0.7244,0.9083

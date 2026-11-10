@@ -1,7 +1,0 @@
-experiment_id,date,owner,git_commit,hypothesis,change_vs_previous,model,pretrained_model,augmentation,seed,val_accuracy,val_es,val_en,val_pt,val_fr,val_es_en,train_time_min,kaggle_submission,kaggle_public_score,decision,notes
-E0,,,,Establecer una línea base profunda entrenada sobre el train oficial.,,Embedding + BiGRU,,,42,,,,,,,,,,,
-E1,,,,Transfer learning multilingüe debería mejorar idiomas y code-switching.,,XLM-RoBERTa,,,42,,,,,,,,,,,
-E2,,,,Ajustes controlados de LR/max_length/epochs deberían mejorar generalización.,,XLM-RoBERTa ajustado,,,42,,,,,,,,,,,
-E3,,,,Medir de forma aislada el efecto del aumento de datos.,,Control vs augmentation,,,42,,,,,,,,,,,
-E4,,,,Atacar el subgrupo o tipo de error dominante observado en validación.,,Dirigido por errores,,,42,,,,,,,,,,,
-E5,,,,Congelar la mejor configuración defendible para el envío final.,,Final,,,42,,,,,,,,,,,
