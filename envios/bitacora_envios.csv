@@ -1,0 +1,7 @@
+envio,archivo,experimento,descripcion,val_accuracy,val_nuevas,kaggle_publico
+1,entrega1.csv,E0_bigru,Embedding + BiGRU entrenada desde cero (línea base profunda),0.8337,0.7244,
+2,entrega2.csv,E1_xlmr_base,"Fine-tuning de XLM-RoBERTa base (transferencia multilingüe), sin aumentación",0.8972,0.8718,
+3,entrega3.csv,E3_xlmr_base_all,XLM-RoBERTa base + aumentación (traducción cruzada + code-switching sintético + ruido ortográfico),0.9111,0.8947,
+4,entrega4.csv,E4_xlmr_large_all,XLM-RoBERTa large (embeddings congelados) + las tres aumentaciones,0.9148,0.9103,
+5,entrega5.csv,E3_xlmr_base_all + E4_xlmr_large_all,Promedio de probabilidades de XLM-R base + aumentación y XLM-R large + aumentación (entrenados solo con el split de entrenamiento),0.9201,0.9146,
+6,entrega6.csv,E5: E3_xlmr_base_all_full + E4_xlmr_large_all_full,Modelo final (modelo_final/): ensamble base + large re-entrenado con todo el train,,,

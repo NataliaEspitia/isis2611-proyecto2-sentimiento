@@ -1,24 +1,20 @@
-# Competition data: download separately; do not publish by accident.
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
+# Datos de la competencia (se descargan de Kaggle y se ponen en la raíz, junto al notebook)
+/train.csv
+/eval.csv
+/sample_submission.csv
 
-# Trained models / checkpoints can be large. Use Drive, Kaggle output or Git LFS if needed.
-models/*
-!models/.gitkeep
-checkpoints/
-*.h5
-*.keras
+# Modelo final: los pesos pesan 0.56 GB + 1.1 GB (límite de GitHub: 100 MB). Se entrega por Bloque Neón.
+modelo_final/
+
+# Carpetas de trabajo que el notebook crea al ejecutarse (partición, datos aumentados, artefactos por corrida)
+datos_auxiliares/
+experimentos/
+modelos/
+*.safetensors
+*.bin
 *.pt
 *.pth
 *.ckpt
-*.joblib
-*.safetensors
-
-# Kaggle submissions: keep local unless you intentionally want to version a specific one.
-submissions/*.csv
-!submissions/.gitkeep
 
 # Python / Jupyter
 __pycache__/
