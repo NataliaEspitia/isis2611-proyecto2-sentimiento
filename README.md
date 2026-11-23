@@ -11,7 +11,8 @@ El notebook principal es `proyecto_parte2.ipynb`. Contiene el flujo completo y r
 - E2: comparación de hiperparámetros/modelos (incluye mDeBERTa-v3 base y XLM-R large).
 - E3: comparación controlada con/sin aumentación (traducción, code-switching y ruido).
 - E4: XLM-R large + aumentación, dirigido por el análisis de errores.
-- E5: ensamble final XLM-R base + XLM-R large reentrenado con todo el train.
+- E5: ensamble 50/50 XLM-R base + XLM-R large sobre el split fijo; mejor validación y mejor public score observado.
+- E6: reentrenamiento de ese ensamble con todo el train; experimento posterior que no mejoró el public.
 - Análisis por idioma, fenómenos lingüísticos, varias semillas, errores y limitaciones.
 
 Las submissions versionadas están en `envios/` y su trazabilidad en `envios/bitacora_envios.csv`.
@@ -46,12 +47,14 @@ Además del notebook final, Bloque Neón requiere el modelo entrenado y un docum
 
 ## Modelo final actual
 
-En el notebook, E5 es un ensamble de:
+El candidato seleccionado es **entrega5 / E5**, un ensamble 50/50 de:
 
-- `FacebookAI/xlm-roberta-base` + aumentación;
-- `FacebookAI/xlm-roberta-large` + aumentación.
+- `E3_xlmr_base_all`: `FacebookAI/xlm-roberta-base` + aumentación, seed 42, entrenado sobre el split de entrenamiento;
+- `E4_xlmr_large_all`: `FacebookAI/xlm-roberta-large` + aumentación, seed 42, entrenado sobre el mismo split.
 
-Los pesos se excluyen de GitHub por tamaño y se entregan por Bloque Neón.
+E5 alcanza 0.9201 en validation y 0.90324 en Kaggle público. El posterior reentrenamiento full (E6/entrega6) obtuvo 0.89685 en public, por lo que se conserva como experimento pero no como modelo seleccionado.
+
+Los pesos se excluyen de GitHub por tamaño y se entregan por Bloque Neón. Ver `docs/FINAL_MODEL_DECISION.md`.
 
 ## Sustentación
 
