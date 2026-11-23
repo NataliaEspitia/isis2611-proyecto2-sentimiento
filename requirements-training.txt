@@ -1,0 +1,13 @@
+# Dependencias usadas por el notebook/proceso de reentrenamiento.
+# PyTorch puede requerir una instalación específica para tu GPU/CUDA:
+# https://pytorch.org/get-started/locally/
+numpy
+pandas
+scikit-learn
+matplotlib
+transformers
+huggingface-hub
+safetensors
+lingua-language-detector
+sentencepiece
+sacremoses
