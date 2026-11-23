@@ -1,0 +1,13 @@
+{
+  "experiment_id": "E_aux_embeddingbag",
+  "model": "EmbeddingBag + MLP",
+  "seed": 42,
+  "validation_accuracy": 0.6858817782120176,
+  "validation_ci95_low": 0.67171470444553,
+  "validation_ci95_high": 0.6998045920859794,
+  "best_epoch": 13,
+  "vocab_size_validation_run": 12081,
+  "stress_accuracy_auxiliary": 0.4888888888888889,
+  "role": "control de capacidad; no candidato final",
+  "full_train_submission": "envios/entrega7_embeddingbag.csv"
+}
